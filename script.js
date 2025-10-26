@@ -1,0 +1,1 @@
+document.querySelectorAll('.proj-card img').forEach(i=>i.addEventListener('click',e=>window.open(e.target.src)))
